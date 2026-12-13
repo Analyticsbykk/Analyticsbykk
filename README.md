@@ -31,6 +31,13 @@ Key features:
 
 🔗 [View Project on GitHub](https://github.com/Analyticsbykk/Motor-Insurance-Claims-Analysis)
 
+### 📊 Dashboard Preview
+
+![Motor Insurance Claims Dashboard](https://raw.githubusercontent.com/Analyticsbykk/Motor-Insurance-Claims-Analysis/main/Motor_Insurance_Dashboard.webp)
+
+[Explore the complete project →](https://github.com/Analyticsbykk/Motor-Insurance-Claims-Analysis)
+
+
 ### 🎯 Currently Learning
 
 - Advanced Excel
